@@ -24,7 +24,7 @@
 
 ## Competitive Programming
 
-**LeetCode Guardian** · rating **2,142** (top 1.28%) · **845** solved (116 hard) · **199**-day max streak
+**LeetCode Guardian** · rating **2,142** (top 1.28%) · **850+** solved  · **199**-day max streak
 
 ## Tech Stack
 
@@ -35,7 +35,7 @@
 
 ## Also into
 
-Cybersecurity CTFs, quant finance, behavioral economics, and reading Kafka, Camus and Dostoevsky.
+Opensource contributions, Cybersecurity CTFs, quant finance, behavioral economics.
 
 ---
 
