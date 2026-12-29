@@ -19,7 +19,6 @@
 |---|---|---|
 | [**ADVENT 2.0**](https://github.com/Arunhere1907/ADVENT-2.0) | Voice-controlled AI assistant for Windows desktop | Python, Electron, Whisper, scikit-learn, SQLite |
 | [**PTG Orchestrator**](https://github.com/Arunhere1907/ptg-orchestrator) · [demo](https://arunhere1907.github.io/ptg-orchestrator) | Agent orchestration pipeline with Gemini calls and MCP configs (demo is frontend-only) | Gemini, MCP |
-| **Concord26** | GenAI stadium operations platform for FIFA World Cup 2026 | React 19, TypeScript, Tailwind, Gemini |
 | [**CodeBase**](https://codebase-rust.vercel.app) *(in progress)* | One dashboard for competitive programming and GitHub stats | React, Vite, Firebase |
 
 ## Competitive Programming
